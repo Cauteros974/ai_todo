@@ -95,6 +95,9 @@ class AppTheme {
             color: AppColors.border,
           ),
         ),
+        focusedBorder: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(14),
+        ),
       )
     )
   }
