@@ -25,7 +25,8 @@ class AppTheme {
 
       textTheme: const TextTheme(
         headlineLarge: TextStyle(
-          fontSize: 18
+          fontSize: 18,
+          fontWeight: FontWeight.w500,
         )
       )
     )
