@@ -60,6 +60,9 @@ class AppTheme {
             horizontal: 24,
             vertical: 16,
           ),
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(14),
+          ),
         )
       )
     )
