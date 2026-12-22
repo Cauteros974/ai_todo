@@ -44,7 +44,22 @@ final GoRouter appRouter = GoRouter(
             ),
           ],
         ),
-        
+
+        // Analytics.
+        StatefulShellBranch(
+          routes: [
+            GoRoute(
+              path: '/analytics',
+              builder: (context, state) {
+                return const PlaceholderScreen(
+                  title: 'Analytics',
+                  description: 'Productivity statistics will be displayed here.',
+                  icon: Icons.bar_chart_rounded,
+                );
+              },
+            ),
+          ],
+        ),
       ],
     ),
   ],
