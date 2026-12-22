@@ -8,7 +8,7 @@ final GoRouter appRouter = GoRouter(
       path: '/',
       builder: (context, state) => const Scaffold(
         body: Center(
-          child: Text('AI Todo — Главный экран'),
+          child: Text('AI Todo — Main Screen'),
         ),
       ),
     ),
