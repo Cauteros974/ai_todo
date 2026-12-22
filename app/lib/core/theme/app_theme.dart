@@ -16,6 +16,7 @@ class AppTheme {
         surface: AppColors.surface,
       ),
 
+      // General style of AppBar
       appBarTheme: const AppBarTheme(
         backgroundColor: AppColors.background,
         foregroundColor: AppColors.textPrimary,
@@ -23,6 +24,7 @@ class AppTheme {
         centerTitle: false,
       ),
 
+      // Style of text elements
       textTheme: const TextTheme(
         headlineLarge: TextStyle(
           fontSize: 28,
@@ -47,6 +49,12 @@ class AppTheme {
           fontSize: 13,
           color: AppColors.textSecondary,
         ),
+      ),
+
+      elevatedButtonTheme: ElevatedButtonThemeData(
+        style: ElevatedButton.styleFrom(
+          backgroundColor: AppColors.primary
+        )
       )
     )
   }
