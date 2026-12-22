@@ -35,9 +35,17 @@ class AppTheme {
           color: AppColors.textPrimary,
         ),
         titleLarge: TextStyle(
-          fontSize: 20,
+          fontSize: 18,
           fontWeight: FontWeight.w600,
           color: AppColors.textPrimary,
+        ),
+        bodyLarge: TextStyle(
+          fontSize: 15,
+          color: AppColors.textPrimary,
+        ),
+        bodyMedium: TextStyle(
+          fontSize: 13,
+          color: AppColors.textSecondary,
         ),
       )
     )
