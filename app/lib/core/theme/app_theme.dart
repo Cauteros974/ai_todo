@@ -89,6 +89,12 @@ class AppTheme {
             color: AppColors.border,
           ),
         ),
+        enabledBorder: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(14),
+          borderSide: const BorderSide(
+            color: AppColors.border,
+          ),
+        ),
       )
     )
   }
