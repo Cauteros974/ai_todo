@@ -15,7 +15,20 @@ final GoRouter appRouter = GoRouter(
           navigationShell: navigationShell,
         );
       },
-      
+
+      branches: [
+        // Main.
+        StatefulShellBranch(
+          routes: [
+            GoRoute(
+              path: '/',
+              builder: (context, state) {
+                return const HomeScreen();
+              },
+            ),
+          ],
+        ),
+      ],
     ),
   ],
 );
