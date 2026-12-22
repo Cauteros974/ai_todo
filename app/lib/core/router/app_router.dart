@@ -28,6 +28,23 @@ final GoRouter appRouter = GoRouter(
             ),
           ],
         ),
+
+        // Calendar.
+        StatefulShellBranch(
+          routes: [
+            GoRoute(
+              path: '/calendar',
+              builder: (context, state) {
+                return const PlaceholderScreen(
+                  title: 'Calendar',
+                  description: 'Task scheduling by date will take place here.',
+                  icon: Icons.calendar_month_rounded,
+                );
+              },
+            ),
+          ],
+        ),
+        
       ],
     ),
   ],
