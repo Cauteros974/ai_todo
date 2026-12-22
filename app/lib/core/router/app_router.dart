@@ -60,6 +60,22 @@ final GoRouter appRouter = GoRouter(
             ),
           ],
         ),
+
+        // Profile.
+        StatefulShellBranch(
+          routes: [
+            GoRoute(
+              path: '/profile',
+              builder: (context, state) {
+                return const PlaceholderScreen(
+                  title: 'Profile',
+                  description: 'User settings will be here.',
+                  icon: Icons.person_outline_rounded,
+                );
+              },
+            ),
+          ],
+        ),
       ],
     ),
   ],
