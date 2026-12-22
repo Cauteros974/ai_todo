@@ -21,6 +21,12 @@ class AppTheme {
         foregroundColor: AppColors.textPrimary,
         elevation: 0,
         centerTitle: false,
+      ),
+
+      textTheme: const TextTheme(
+        headlineLarge: TextStyle(
+          fontSize: 18
+        )
       )
     )
   }
