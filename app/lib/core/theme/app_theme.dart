@@ -28,7 +28,12 @@ class AppTheme {
           fontSize: 28,
           fontWeight: FontWeight.w700,
           color: AppColors.textPrimary,
-        )
+        ),
+        headlineMedium: TextStyle(
+          fontSize: 22,
+          fontWeight: FontWeight.w700,
+          color: AppColors.textPrimary,
+        ),
       )
     )
   }
